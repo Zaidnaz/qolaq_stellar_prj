@@ -53,7 +53,7 @@ soroban network add local --rpc-url http://localhost:8000/soroban/rpc --network-
 
 ```powershell
 cd contracts
-cargo build --release -p qolaq-pool
+cargo build --target wasm32-unknown-unknown --release -p qolaq-pool
 ```
 
 4) Deploy the contract WASM:

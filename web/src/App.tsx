@@ -155,7 +155,7 @@ export default function App() {
               Contribute
             </button>
           </div>
-          <div className="small">Requires the pool token allowance in your wallet.</div>
+          <div className="small">Your wallet will authorize the token transfer.</div>
         </div>
 
         <div className="card">
